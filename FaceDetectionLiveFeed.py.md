@@ -5,9 +5,7 @@ Before you start, please make sure that prerequisites are met, otherwise it won'
 1. Launch Terminal/Console
 2. [Launch Anaconda Environment 
 2. Navigate to Face Detection folder
-3. execute: `python faceDetection.py`
-
-![Result](https://github.com/WeGoNow/FaceDetection/blob/master/docHelp/faceDetectionResult.PNG)
+3. execute: `python faceDetectionLifeFeed.py`
 
 
 ***
