@@ -1,5 +1,13 @@
-## Execution
+## Prerequisites
+* Python 2.7+
+* OpenCV 2.4+
+* Being able to successfully run in a python console `import cv2`
+
+If one or more prerequs fail, try out Anaconda.  See ./anaconda/HowTo.txt for more info. 
+
+## WeGo
 1. Launch Terminal/Console
+2. [Launch Anaconda Environment 
 2. Navigate to Face Detection folder
 3. execute: `python faceDetection.py`
 
