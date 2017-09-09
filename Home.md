@@ -48,3 +48,5 @@ wincertstore              0.2                      py27_0
 zlib                      1.2.11                    vc9_0  [vc9]
 
 ### Debian Stretch (RaspberryPi 3)
+OpenCV 3.3.0-dev
+Python 2.7.13
