@@ -1,11 +1,4 @@
-## Prerequisites
-* Python 2.7+
-* OpenCV 2.4+
-* Being able to successfully run in a python console `import cv2`
-
-If one or more prerequs fail, try out Anaconda.  See ./anaconda/HowTo.txt for more info. 
-
-## WeGo
+## **WeGo**
 1. Launch Terminal/Console
 2. [Launch Anaconda Environment 
 2. Navigate to Face Detection folder
@@ -14,7 +7,13 @@ If one or more prerequs fail, try out Anaconda.  See ./anaconda/HowTo.txt for mo
 ![Result](https://github.com/WeGoNow/FaceDetection/blob/master/docHelp/faceDetectionResult.PNG)
 
 
-## Multi-Environment Setup
+***
+
+
+## **Prerequisites**
+* Python 2.7+
+* OpenCV 2.4+
+* Being able to successfully run in a python console `import cv2`
 
 ### Windows 7 64bit && Win 10 64bit:
 * Anaconda (https://www.anaconda.com/download/) [platform : win-64, conda version : 4.3.25]
@@ -45,8 +44,9 @@ tk                        8.5.18                    vc9_0  [vc9]
 vs2008_runtime            9.00.30729.5054               0
 wheel                     0.29.0                   py27_0
 wincertstore              0.2                      py27_0
-zlib                      1.2.11                    vc9_0  [vc9]
+zlib                      1.2.11                    vc9_0  [vc9]*
+* If one or more prerequs fail, try out Anaconda.  See ./anaconda/HowTo.txt for more info. 
 
-### Debian Stretch (RaspberryPi 3)
+### Debian Stretch (Raspberry Pi 3)
 * OpenCV 3.3.0-dev
 * Python 2.7.13
