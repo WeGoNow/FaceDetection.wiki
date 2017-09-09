@@ -9,6 +9,10 @@ Before you start, please make sure that prerequisites are met, otherwise it won'
 
 ![Result](https://github.com/WeGoNow/FaceDetection/blob/master/docHelp/faceDetectionResult.PNG)
 
+
+***
+
+
 ## **Prerequisites**
 * Python 2.7+
 * OpenCV 2.4+
