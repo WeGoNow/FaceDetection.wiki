@@ -3,7 +3,7 @@
 2. Navigate to Face Detection folder
 3. execute: `python faceDetection.py`
 
-
+![Result](https://github.com/WeGoNow/FaceDetection/blob/master/docHelp/faceDetectionResult.PNG)
 
 
 ## Multi-Environment Setup
